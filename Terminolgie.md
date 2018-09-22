@@ -30,10 +30,10 @@ Hier vind u de complete terminologie die is gebruikt binnen FestiSpec.
 - Management verwerkt de gegevens tot een rapport
 - Dit rapport wordt geleverd aan de klant
 
-**Inspectie aanvraag:** Een verzoek om een inspectie uit te laten voeren.
-
-**Opdracht:** een opgeslagen inspectie verzoek
+**Opdracht:** een verzoek tot inspectie
 
 **Template:** een van te voren gemaakte vragenlijst met standaardvragen voor een inspectie
 
 **Sollicitant:** Een potentiële inspecteur voor FestiSpec
+
+**Management Rapportage:** Een rapport waarin bijvoorbeeld de jaarcijfers van FestiSpec weergegeven worden, bestemd voor het management van FestiSpec
