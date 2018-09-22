@@ -1,4 +1,5 @@
-**Terminologie**
+# **Terminologie** 
+Hier vind u de complete terminologie die is gebruikt binnen FestiSpec.
 
 **Responsive ontwerp:** Een benadering van webdesign waarbij de web developer streeft naar een optimale webervaring voor een breed scala aan apparaten (van desktop computerschermen tot mobiele telefoons).
 
