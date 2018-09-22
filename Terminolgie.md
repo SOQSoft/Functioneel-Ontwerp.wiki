@@ -18,7 +18,7 @@
 
 **Verslag:** door inspecteur ingevulde vragenlijst, bestemd voor de analist
 
-**Vragenlijst:**Vooraf gemaakt document voor een inspectie. Gemaakt in samenwerking met de klant
+**Vragenlijst:** Vooraf gemaakt document voor een inspectie. Gemaakt in samenwerking met de klant
 
 **Inspectie:** Het proces vanaf het inplannen van een inspectie tot en met het leveren van een rapport.
 - Plannen van een datum voor een inspectie
