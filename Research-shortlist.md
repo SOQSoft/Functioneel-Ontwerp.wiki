@@ -1,6 +1,11 @@
 To get some inspiration on how other systems are doing things, an list of similar systems of what we are creating is needed.
 Therefore we have created a list of similar applications below.
 
+
+The software in the lists qualify for the following category's:
+- Project managemnet software
+- 
+
 ## The longlist
 - [oracle ERP](https://www.oracle.com/applications/erp/)
 - [SAP](https://www.sap.com/products/enterprise-management-erp.html)
