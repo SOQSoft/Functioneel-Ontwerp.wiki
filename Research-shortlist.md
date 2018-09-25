@@ -10,6 +10,8 @@ Therefore we have created a list of similar applications below.
 - [Hubspot CRM](https://www.poimapper.com/en/quality-audit/)
 - [Klipfolio](https://www.klipfolio.com/capterra)
 - [DBextra](http://dbxtra.com/)
-- 
+- [Formbuilder](https://www.123formbuilder.com/)
+- [monday.com project management](https://monday.com/features/)
 
 ## The shortlist
+- 
