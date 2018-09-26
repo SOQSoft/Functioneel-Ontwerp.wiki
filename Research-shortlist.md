@@ -3,8 +3,10 @@ Therefore we have created a list of similar applications below.
 
 
 The software in the lists qualify for the following category's:
-- Project managemnet software
-- 
+- Project management software
+- Enterprise resource planning
+- Survey building tools
+- Data visualisation tools.
 
 ## The longlist
 - [oracle ERP](https://www.oracle.com/applications/erp/)
@@ -19,4 +21,5 @@ The software in the lists qualify for the following category's:
 - [monday.com project management](https://monday.com/features/)
 
 ## The shortlist
-- 
+- **Google forms** has a excellent form survey builder that could empower the inspections. Combine this with the great resource planning that **monday.com** can provide, and you have a system that can be a good working machine.
+- **SAP** is the market leader in company resource planning software. Their sofware can be extended with new features by adding add-ons from their ecosystem or writing your own, However, this can be very pricey.
