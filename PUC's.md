@@ -646,9 +646,9 @@
 
 * Het systeem wijzigt de status van een inspecteur naar actief
 
-**Resultaat**:
+**Resultaat**: Inspecteur staat betergemeld in het systeem
 
-###Nieuwe klant aanmelden
+### Nieuwe klant aanmelden
 
 **BUC nr.**: 5
 
