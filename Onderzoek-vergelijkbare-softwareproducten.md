@@ -1,14 +1,22 @@
-To get some inspiration on how other systems are doing things, an list of similar systems of what we are creating is needed.
-Therefore we have created a list of similar applications below.
+Om inspiratie op te doen over hoe andere systemen dingen doen, is een lijst van vergelijkbare systemen nodig van wat we creëren.
+Daarom hebben we hieronder een lijst met soortgelijke applicaties gemaakt.
+
+De applicaties in de lange lijst vallen onder de Volgende categorieën:
+- **Project management software**
+
+   Software waarmee voortgang van een project kan worden bijgehouden.
+- **Enterprise resource planning.**
+
+  Software waarmee bedrijfsprocessen ondersteund kunnen worden, meestal bestaande uit kleine modules.
+- **Survey building tools**
+
+  Software waarmee men een vragenlijst kan opstellen en die aan vragen naar mensen kan sturen.
+- **Data visualisation tools.**
+  
+  Software waarmee data in visuele vormen kan worden gezet en rapporten gegenereerd kunnen worden.
 
 
-The software in the lists qualify for the following category's:
-- Project management software
-- Enterprise resource planning
-- Survey building tools
-- Data visualisation tools.
-
-## The longlist
+## The lange lijst van applicaties
 - [oracle ERP](https://www.oracle.com/applications/erp/)
 - [SAP](https://www.sap.com/products/enterprise-management-erp.html)
 - [Google forms](https://www.google.com/forms/about/)
