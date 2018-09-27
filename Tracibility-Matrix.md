@@ -3,7 +3,7 @@ Van BUC naar PUC
 |  BUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |  PUC |  |  |  |  |  |  |  |  |  |
-|  [1](Ziekmelden) | x |  |  | / |  |  |  |  |  |
+|  [1](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-meldt-zich-aan) | x |  |  | / |  |  |  |  |  |
 |  2 | x |  |  | / |  |  |  |  |  |
 |  3 | x |  |  | / |  |  |  |  |  |
 |  4 |  |  |  | / |  |  | x |  |  |
