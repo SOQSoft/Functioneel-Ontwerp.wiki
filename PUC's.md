@@ -1,4 +1,5 @@
-<h1>Inhoudsopgave</h1>
+# Inhoudsopgave
+
 - [Sollicitant meldt zich aan](#sollicitant-meldt-zich-aan)
 - [Sollicitant uitnodigen voor gesprek](#sollicitant-uitnodigen-voor-gesprek)
 - [Sollicitant aannemen](#sollicitant-aannemen)
