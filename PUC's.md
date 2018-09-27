@@ -26,7 +26,8 @@
 
 * Systeem verzendt een bevestigingsmail naar de sollicitant 
 
-**Resultaat: **Sollicitant heeft zich succesvol aangemeld bij FestiSpec
+**Resultaat**: Sollicitant heeft zich succesvol aangemeld bij FestiSpec
+
 
 ### Sollicitant uitnodigen voor gesprek
 
@@ -50,7 +51,7 @@
 
 * Manager laat het systeem uitnodigingen versturen naar de sollicitanten met daarin alle relevante gegevens
 
-**Resultaat:** Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
+**Resultaat**: Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
 
 ### Sollicitant aannemen
 
@@ -72,7 +73,8 @@
 
 * Systeem stuurt bevestiging naar nieuwe inspecteur
 
-**Resultaat: **Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
+**Resultaat**: Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
+
 
 ### Nieuw template maken
 
@@ -96,7 +98,7 @@
 
 * Manager slaat het nieuwe template op in het systeem
 
-**Resultaat: **Er is een nieuw template gemaakt op het systeem door Manager.
+**Resultaat**: Er is een nieuw template gemaakt op het systeem door Manager.
 
 ### Template ophalen
 
@@ -118,7 +120,8 @@
 
 * Manager haalt de template op
 
-**Resultaat: **De gezochte template is opgehaald
+**Resultaat**: De gezochte template is opgehaald.
+
 
 ### Template wijzigen
 
@@ -142,7 +145,8 @@
 
 * Manager slaat het gewijzigde template op
 
-**Resultaat: **Het template is aangepast door Manager
+**Resultaat**: Het template is aangepast door Manager.
+
 
 ### Vragenlijst maken
 
@@ -166,7 +170,8 @@
 
 * Manager slaat de vragenlijst definitief op in het systeem
 
-**Resultaat: **Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
+**Resultaat**: Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
+
 
 ### Nieuwe opdracht aanmaken
 
