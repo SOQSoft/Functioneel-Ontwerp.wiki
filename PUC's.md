@@ -26,8 +26,7 @@
 
 * Systeem verzendt een bevestigingsmail naar de sollicitant 
 
-**Resultaat**: Sollicitant heeft zich succesvol aangemeld bij FestiSpec
-
+**Resultaat: **Sollicitant heeft zich succesvol aangemeld bij FestiSpec
 
 ### Sollicitant uitnodigen voor gesprek
 
@@ -51,7 +50,7 @@
 
 * Manager laat het systeem uitnodigingen versturen naar de sollicitanten met daarin alle relevante gegevens
 
-**Resultaat**: Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
+**Resultaat:** Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
 
 ### Sollicitant aannemen
 
@@ -73,8 +72,7 @@
 
 * Systeem stuurt bevestiging naar nieuwe inspecteur
 
-**Resultaat**: Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
-
+**Resultaat: **Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
 
 ### Nieuw template maken
 
@@ -98,7 +96,7 @@
 
 * Manager slaat het nieuwe template op in het systeem
 
-**Resultaat**: Er is een nieuw template gemaakt op het systeem door Manager.
+**Resultaat: **Er is een nieuw template gemaakt op het systeem door Manager.
 
 ### Template ophalen
 
@@ -120,8 +118,7 @@
 
 * Manager haalt de template op
 
-**Resultaat**: De gezochte template is opgehaald.
-
+**Resultaat: **De gezochte template is opgehaald
 
 ### Template wijzigen
 
@@ -145,8 +142,7 @@
 
 * Manager slaat het gewijzigde template op
 
-**Resultaat**: Het template is aangepast door Manager.
-
+**Resultaat: **Het template is aangepast door Manager
 
 ### Vragenlijst maken
 
@@ -170,8 +166,7 @@
 
 * Manager slaat de vragenlijst definitief op in het systeem
 
-**Resultaat**: Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
-
+**Resultaat: **Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
 
 ### Nieuwe opdracht aanmaken
 
@@ -427,6 +422,8 @@
 
 **Resultaat**: De Inspecteur staat ziekgemeld in het systeem
 
+##Vervanging regelen voor zieken
+
 **BUC nr.**: 3
 
 **PUC nr.**: 18
@@ -449,6 +446,8 @@
 
 **Resultaat**: De zieke inspecteur is vervangen door een nieuwe
 
+###Wijziging inspecteurgegevens doorvoeren
+
 **BUC nr.**:
 
 **PUC nr.**: 19
@@ -470,6 +469,8 @@
 * Het systeem stuurt de desbetreffende inspecteur een bericht met daarin de bevestiging van de gewijzigde gegevens of met de reden waarom de gewijzigde gegevens zijn afgewezen
 
 **Resultaat**: Het verzoek tot wijziging is afgehandeld
+
+###Inspecteurgegevens wijzigen
 
 **BUC nr.**:
 
@@ -497,6 +498,8 @@
 
 **Resultaat**: Een verzoek om de gegevens van de inspecteur te wijzigen is verstuurd naar het management van FestiSpec
 
+###Beschikbaarheid opgeven
+
 **BUC nr.**: 2
 
 **PUC nr.**: 21
@@ -518,6 +521,8 @@
 * Het systeem slaat deze data op in de database van FestiSpec
 
 **Resultaat**:** **de beschikbaarheid van de inspecteur is opgeslagen
+
+###Inspectie uitvoeren
 
 **BUC nr.**:7
 
@@ -541,6 +546,8 @@
 
 **Resultaat**:** **de inspectie is uitgevoerd
 
+###Vraag beantwoorden
+
 **BUC nr.**:7
 
 **PUC nr.**: 23
@@ -563,6 +570,8 @@
 
 **Resultaat**: Een vraag uit de vragenlijst is beantwoord en opgeslagen
 
+###Ingevulde vragenlijst verzenden 
+
 **BUC nr.**:7
 
 **PUC nr.**:24
@@ -584,6 +593,8 @@
 * Het systeem synchroniseert de, lokaal, opgeslagen vragenlijst met de database van FestiSpec
 
 **Resultaat**: De ingevulde vragenlijst staat op de server van FestiSpec
+
+###Antwoord wijzigen
 
 **BUC nr.**:7
 
@@ -611,6 +622,8 @@
 
 **Resultaat**: Een vraag is gewijzigd
 
+###Betermelden
+
 **BUC nr.**:3
 
 **PUC nr.**: 26
@@ -634,6 +647,8 @@
 * Het systeem wijzigt de status van een inspecteur naar actief
 
 **Resultaat**:
+
+###Nieuwe klant aanmelden
 
 **BUC nr.**: 5
 
