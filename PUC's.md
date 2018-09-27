@@ -402,6 +402,8 @@
 
 **Resultaat**: Er is een inspecteur ingepland op een inspectie
 
+### Ziekmelden
+
 **BUC nr.**: 3
 
 **PUC nr.**: 17
@@ -422,7 +424,7 @@
 
 **Resultaat**: De Inspecteur staat ziekgemeld in het systeem
 
-##Vervanging regelen voor zieken
+### Vervanging regelen voor zieken
 
 **BUC nr.**: 3
 
@@ -446,7 +448,7 @@
 
 **Resultaat**: De zieke inspecteur is vervangen door een nieuwe
 
-###Wijziging inspecteurgegevens doorvoeren
+### Wijziging inspecteurgegevens doorvoeren
 
 **BUC nr.**:
 
@@ -470,7 +472,7 @@
 
 **Resultaat**: Het verzoek tot wijziging is afgehandeld
 
-###Inspecteurgegevens wijzigen
+### Inspecteurgegevens wijzigen
 
 **BUC nr.**:
 
@@ -498,7 +500,7 @@
 
 **Resultaat**: Een verzoek om de gegevens van de inspecteur te wijzigen is verstuurd naar het management van FestiSpec
 
-###Beschikbaarheid opgeven
+### Beschikbaarheid opgeven
 
 **BUC nr.**: 2
 
@@ -522,7 +524,7 @@
 
 **Resultaat**:** **de beschikbaarheid van de inspecteur is opgeslagen
 
-###Inspectie uitvoeren
+### Inspectie uitvoeren
 
 **BUC nr.**:7
 
@@ -546,7 +548,7 @@
 
 **Resultaat**:** **de inspectie is uitgevoerd
 
-###Vraag beantwoorden
+### Vraag beantwoorden
 
 **BUC nr.**:7
 
@@ -570,7 +572,7 @@
 
 **Resultaat**: Een vraag uit de vragenlijst is beantwoord en opgeslagen
 
-###Ingevulde vragenlijst verzenden 
+### Ingevulde vragenlijst verzenden 
 
 **BUC nr.**:7
 
@@ -594,7 +596,7 @@
 
 **Resultaat**: De ingevulde vragenlijst staat op de server van FestiSpec
 
-###Antwoord wijzigen
+### Antwoord wijzigen
 
 **BUC nr.**:7
 
@@ -622,7 +624,7 @@
 
 **Resultaat**: Een vraag is gewijzigd
 
-###Betermelden
+### Betermelden
 
 **BUC nr.**:3
 
