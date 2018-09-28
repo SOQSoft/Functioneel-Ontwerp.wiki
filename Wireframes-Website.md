@@ -4,7 +4,7 @@ https://imgur.com/iQMVXBm
 2. Inspecteur gegevens wijzigen
 https://imgur.com/0w4JKW7
 
-3. Àntwoorden wijzigen
+3. Vragenlijst
 https://imgur.com/yRE0BVO
 
 4. Ingevulde vragen verzenden
