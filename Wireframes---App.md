@@ -1,5 +1,5 @@
 1. Offerte overzicht 
- \ https://imgur.com/On8uBUX
+ / https://imgur.com/On8uBUX
 
 2. Factuur aanmaken
   \https://imgur.com/MVmWQdm
