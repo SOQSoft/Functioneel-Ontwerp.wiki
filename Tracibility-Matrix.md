@@ -17,7 +17,6 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  [10](https://github.com/SOQSoft/wiki/wiki/PUC's#opdracht-verwerken-tot-een-inspectie) |  |  |  | / | x |  |  |  |  |
 |  [11](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-annuleren) |  |  |  | / | x |  |  |  |  |
 |  [12](https://github.com/SOQSoft/wiki/wiki/PUC's#factuur-opstellen) |  |  |  | / |  |  |  |  | x |
-|  13 |  |  |  | / |  |  |  |  |  |
 |  [14](https://github.com/SOQSoft/wiki/wiki/PUC's#festival-rapport-maken) |  |  |  | / |  |  |  | x |  |
 |  [15](https://github.com/SOQSoft/wiki/wiki/PUC's#managementrapportage-opvragen) |  |  |  | / |  |  |  |  |  |
 |  [16](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurs-inplannen) |  |  |  | / | x |  |  |  |  |
