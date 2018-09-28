@@ -13,11 +13,11 @@ https://imgur.com/rUCASyD
 5. Gegevens opvragen wachtwoord
 https://imgur.com/0QYoI8e
 
-6. Home
-https://imgur.com/WKDdf1t
-
-7. Inchecken
+6. Home 
 https://imgur.com/7c5tnfL
+
+7. Home - Inchecken
+https://imgur.com/WKDdf1t
 
 8. Inchecken bevestigen
 https://imgur.com/XtcJ8cj
