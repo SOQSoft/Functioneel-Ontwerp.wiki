@@ -29,5 +29,5 @@ De applicaties in de lange lijst vallen onder de Volgende categorieën:
 - [monday.com project management](https://monday.com/features/)
 
 ## The shortlist
-- **Google forms** has a excellent form survey builder that could empower the inspections. Combine this with the great resource planning that **monday.com** can provide, and you have a system that can be a good working machine.
-- **SAP** is the market leader in company resource planning software. Their sofware can be extended with new features by adding add-ons from their ecosystem or writing your own, However, this can be very pricey.
+- **Google forms** Is een geweldige tool om formulieren te maken die anderen kunnen invullen. Het heeft een geweldige intergratie met de rest van de office suite van Google. Daardoor is rapporten genereren zeer gemakkelijk.
+- **SAP** is de marktleider in softwarepakketten voor bedrijfsresources. Hun software kan worden uitgebreid met nieuwe functies door add-ons toe te voegen. Mocht er nog geen passende add-on zijn, dan kan deze worden gemaakt. Dit kan echter erg prijzig zijn.
