@@ -1,8 +1,8 @@
-1. Offerte overzicht 
-\https://imgur.com/On8uBUX
+1. Offerte overzicht\
+https://imgur.com/On8uBUX
 
-2. Factuur aanmaken
-/https://imgur.com/MVmWQdm
+2. Factuur aanmaken/
+https://imgur.com/MVmWQdm
 
 3. Inspecteur overzicht
   \https://imgur.com/k0PGrGN
