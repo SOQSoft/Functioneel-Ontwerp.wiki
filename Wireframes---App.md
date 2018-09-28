@@ -20,7 +20,7 @@ https://imgur.com/FNIzKfW
 https://imgur.com/1kAgdHL
 
 8. Solicitanten uitnodigen\
- a. https://imgur.com/7ZDzuVk\
+ a. https://imgur.com/7ZDzuVk \
  b. https://imgur.com/NYFlUyV
 
 9. Vragenlijst opstellen\
