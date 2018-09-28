@@ -56,7 +56,9 @@
 
 * Systeem verzendt een bevestigingsmail naar de sollicitant 
 
-**Resultaat: **Sollicitant heeft zich succesvol aangemeld bij FestiSpec
+**Resultaat**: Sollicitant heeft zich succesvol aangemeld bij FestiSpec
+
+---
 
 ### Sollicitant uitnodigen voor gesprek
 
@@ -82,6 +84,8 @@
 
 **Resultaat:** Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
 
+---
+
 ### Sollicitant aannemen
 
 **BUC nr.**: 1
@@ -103,6 +107,8 @@
 * Systeem stuurt bevestiging naar nieuwe inspecteur
 
 **Resultaat: **Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
+
+---
 
 ### Nieuw template maken
 
@@ -128,6 +134,8 @@
 
 **Resultaat: **Er is een nieuw template gemaakt op het systeem door Manager.
 
+---
+
 ### Template ophalen
 
 **BUC nr.**: 7
@@ -148,7 +156,9 @@
 
 * Manager haalt de template op
 
-**Resultaat: **De gezochte template is opgehaald
+**Resultaat: **De gezochte template is opgehaald.
+
+---
 
 ### Template wijzigen
 
@@ -172,7 +182,10 @@
 
 * Manager slaat het gewijzigde template op
 
-**Resultaat: **Het template is aangepast door Manager
+**Resultaat: **Het template is aangepast door Manager.
+
+
+---
 
 ### Vragenlijst maken
 
@@ -198,6 +211,8 @@
 
 **Resultaat: **Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
 
+---
+
 ### Nieuwe opdracht aanmaken
 
 **BUC nr.**: 5
@@ -221,6 +236,9 @@
 * Manager vult dit in het systeem aan als een opdracht
 
 **Resultaat**: Er is een opdracht in het systeem ingevoerd op basis van het klantgesprek.
+
+
+---
 
 ### Offerte opstellen
 
@@ -248,7 +266,9 @@
 
 * Het systeem verzendt de offerte naar de klant
 
-**Resultaat**: Er is een offerte verstuurd naar de klant die een wens had voor een nieuwe opdracht
+**Resultaat**: Er is een offerte verstuurd naar de klant die een wens had voor een nieuwe opdracht.
+
+---
 
 ### Opdracht verwerken tot een inspectie
 
@@ -290,7 +310,9 @@
 
 * Systeem stuurt bevestiging per mail naar de klant met alle doorgesproken gegevens
 
-**Resultaat**: Er is een nieuwe klant verwerkt. De klant heeft een inspectie in het systeem laten zetten door Manager en heeft hiervan een bevestigingsmail van ontvangen
+**Resultaat**: Er is een nieuwe klant verwerkt. De klant heeft een inspectie in het systeem laten zetten door Manager en heeft hiervan een bevestigingsmail van ontvangen.
+
+---
 
 ### Inspectie annuleren
 
@@ -316,7 +338,9 @@
 
 * Het systeem stuurt een bevestiging naar de klant
 
-**Resultaat**: Een inspectie is geannuleerd
+**Resultaat**: Een inspectie is geannuleerd.
+
+---
 
 ### Factuur opstellen
 
@@ -344,7 +368,9 @@
 
 * Het systeem stuurt een factuur naar het betalingsbedrijf
 
-**Resultaat**: Er is een factuur opgestuurd naar het tussenbedrijf die de betalingen regelt
+**Resultaat**: Er is een factuur opgestuurd naar het tussenbedrijf die de betalingen regelt.
+
+---
 
 ### Festival rapport maken
 
@@ -372,7 +398,9 @@
 
 * Manager stuurt het rapport op naar de klant
 
-**Resultaat**: Het systeem heeft een verwerkt rapport opgestuurd naar de klant
+**Resultaat**: Het systeem heeft een verwerkt rapport opgestuurd naar de klant.
+
+---
 
 ### Managementrapportage opvragen
 
@@ -400,6 +428,8 @@
 
 **Resultaat**: Er is een managementrapportage opgehaald en uitgeprint.
 
+---
+
 ### Inspecteurs inplannen
 
 **BUC nr.**: 5
@@ -413,8 +443,6 @@
 **Pre-Conditie**: Er is een inspectie, de inspecteur is beschikbaar
 
 **Actor**: Manager, inspecteur
-
-** **
 
 **Stapsgewijze beschrijving (scenario):**
 
@@ -430,7 +458,9 @@
 
 * Het systeem stuurt een bevestiging naar de inspecteur
 
-**Resultaat**: Er is een inspecteur ingepland op een inspectie
+**Resultaat**: Er is een inspecteur ingepland op een inspectie.
+
+---
 
 ### Ziekmelden
 
@@ -452,7 +482,9 @@
 
 * Management veranderd de status van de Inspecteur naar ziek
 
-**Resultaat**: De Inspecteur staat ziekgemeld in het systeem
+**Resultaat**: De Inspecteur staat ziekgemeld in het systeem.
+
+---
 
 ### Vervanging regelen voor zieken
 
@@ -476,7 +508,9 @@
 
 * Het systeem slaat de wijziging op
 
-**Resultaat**: De zieke inspecteur is vervangen door een nieuwe
+**Resultaat**: De zieke inspecteur is vervangen door een nieuwe.
+
+---
 
 ### Wijziging inspecteurgegevens doorvoeren
 
@@ -500,7 +534,9 @@
 
 * Het systeem stuurt de desbetreffende inspecteur een bericht met daarin de bevestiging van de gewijzigde gegevens of met de reden waarom de gewijzigde gegevens zijn afgewezen
 
-**Resultaat**: Het verzoek tot wijziging is afgehandeld
+**Resultaat**: Het verzoek tot wijziging is afgehandeld.
+
+---
 
 ### Inspecteurgegevens wijzigen
 
@@ -528,7 +564,9 @@
 
 * Het systeem verzendt de nieuwe data naar de database van FestiSpec
 
-**Resultaat**: Een verzoek om de gegevens van de inspecteur te wijzigen is verstuurd naar het management van FestiSpec
+**Resultaat**: Een verzoek om de gegevens van de inspecteur te wijzigen is verstuurd naar het management van FestiSpec.
+
+---
 
 ### Beschikbaarheid opgeven
 
@@ -552,7 +590,9 @@
 
 * Het systeem slaat deze data op in de database van FestiSpec
 
-**Resultaat**:** **de beschikbaarheid van de inspecteur is opgeslagen
+**Resultaat**:** **de beschikbaarheid van de inspecteur is opgeslagen.
+
+---
 
 ### Inspectie uitvoeren
 
@@ -576,7 +616,9 @@
 
 * De inspecteur verzend de ingevulde vragenlijst
 
-**Resultaat**:** **de inspectie is uitgevoerd
+**Resultaat**:** **de inspectie is uitgevoerd.
+
+---
 
 ### Vraag beantwoorden
 
@@ -600,7 +642,9 @@
 
 * Het systeem slaat het antwoord lokaal op
 
-**Resultaat**: Een vraag uit de vragenlijst is beantwoord en opgeslagen
+**Resultaat**: Een vraag uit de vragenlijst is beantwoord en opgeslagen.
+
+---
 
 ### Ingevulde vragenlijst verzenden 
 
@@ -624,7 +668,9 @@
 
 * Het systeem synchroniseert de, lokaal, opgeslagen vragenlijst met de database van FestiSpec
 
-**Resultaat**: De ingevulde vragenlijst staat op de server van FestiSpec
+**Resultaat**: De ingevulde vragenlijst staat op de server van FestiSpec.
+
+---
 
 ### Antwoord wijzigen
 
@@ -652,7 +698,9 @@
 
 * Het systeem slaat het nieuwe antwoord op
 
-**Resultaat**: Een vraag is gewijzigd
+**Resultaat**: Een vraag is gewijzigd.
+
+---
 
 ### Betermelden
 
@@ -678,7 +726,9 @@
 
 * Het systeem wijzigt de status van een inspecteur naar actief
 
-**Resultaat**: Inspecteur staat betergemeld in het systeem
+**Resultaat**: Inspecteur staat betergemeld in het systeem.
+
+---
 
 ### Nieuwe klant aanmelden
 
