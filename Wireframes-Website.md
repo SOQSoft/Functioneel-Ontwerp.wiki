@@ -3,7 +3,7 @@
 1. Sollicitant meldt zich aan\
 https://imgur.com/iQMVXBm
 
-2. Home\ 
+2. Home\
 https://imgur.com/7c5tnfL
 
 3. Home - Inchecken\
