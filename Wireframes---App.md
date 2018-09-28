@@ -33,11 +33,11 @@ https://imgur.com/1giOqj7
  https://imgur.com/xkFcabH
 
 12 Vraag toevoegen\
-https://imgur.com/MB2VmiQ\
-https://imgur.com/SWAjL0L\
-https://imgur.com/eX6X2xV\
-https://imgur.com/w351DTb\
-https://imgur.com/3bUHEY7\
+https://imgur.com/MB2VmiQ \
+https://imgur.com/SWAjL0L \
+https://imgur.com/eX6X2xV \
+https://imgur.com/w351DTb \
+https://imgur.com/3bUHEY7 \
 https://imgur.com/GXyoq6R
 
 13. Template overzicht\ 
