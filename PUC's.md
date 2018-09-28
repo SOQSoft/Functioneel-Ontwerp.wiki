@@ -106,7 +106,7 @@
 
 * Systeem stuurt bevestiging naar nieuwe inspecteur
 
-**Resultaat** :Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
+**Resultaat**:Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
 
 ---
 
@@ -132,7 +132,7 @@
 
 * Manager slaat het nieuwe template op in het systeem
 
-**Resultaat** :Er is een nieuw template gemaakt op het systeem door Manager.
+**Resultaat**:Er is een nieuw template gemaakt op het systeem door Manager.
 
 ---
 
@@ -156,7 +156,7 @@
 
 * Manager haalt de template op
 
-**Resultaat** :De gezochte template is opgehaald.
+**Resultaat**:De gezochte template is opgehaald.
 
 ---
 
@@ -182,7 +182,7 @@
 
 * Manager slaat het gewijzigde template op
 
-**Resultaat** :Het template is aangepast door Manager.
+**Resultaat**:Het template is aangepast door Manager.
 
 
 ---
@@ -209,7 +209,7 @@
 
 * Manager slaat de vragenlijst definitief op in het systeem
 
-**Resultaat** :Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
+**Resultaat**:Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
 
 ---
 
@@ -716,7 +716,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario)** :
+**Stapsgewijze beschrijving (scenario)**:
 
 * Een inspecteur gaat naar zijn gebruikerspagina
 
