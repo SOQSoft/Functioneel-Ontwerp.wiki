@@ -1,4 +1,4 @@
-Van BUC naar PUC
+Van BUC naar PUC. Hier staan de BUCs en PUCs genummerd weer gegeven, vervolgens word er een "x" gezet op de plek waar de PUC gebasseerd is op een bepaalde BUC. Er is een BUC waar geen PUC bij gemaakt is en er zijn twee PUCs die niet op een BUC gebasseerd zijn. Deze hebben we verduidelijkt met een "/"
 
 |  BUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
