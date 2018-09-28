@@ -40,7 +40,7 @@ https://imgur.com/w351DTb \
 https://imgur.com/3bUHEY7 \
 https://imgur.com/GXyoq6R
 
-13. Template overzicht\ 
+13. Template overzicht \ 
 https://imgur.com/1PFPc8R
 
 14. Rapportage maken
