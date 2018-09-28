@@ -32,7 +32,7 @@ https://imgur.com/1giOqj7
 11. Nieuwe klant aanmaken\
  https://imgur.com/xkFcabH
 
-12 Vraag toevoegen\
+12. Vraag toevoegen\
 https://imgur.com/MB2VmiQ \
 https://imgur.com/SWAjL0L \
 https://imgur.com/eX6X2xV \
