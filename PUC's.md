@@ -42,7 +42,7 @@
 
 **Actor**: Sollicitant
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Sollicitant voert zijn of haar NAW gegevens in
 
@@ -74,7 +74,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt gegevens op van sollicitanten
 
@@ -82,7 +82,7 @@
 
 * Manager laat het systeem uitnodigingen versturen naar de sollicitanten met daarin alle relevante gegevens
 
-**Resultaat:** Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
+**Resultaat: ** Alle sollicitanten zijn uitgenodigd voor een sollicitatiegesprek
 
 ---
 
@@ -100,13 +100,13 @@
 
 **Actor**: Sollicitant/inspecteur & manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager voert gegevens van sollicitant in in het systeem als inspecteur
 
 * Systeem stuurt bevestiging naar nieuwe inspecteur
 
-**Resultaat**:Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
+**Resultaat**: Sollicitant is succesvol inspecteur geworden, zijn of haar gegevens staan nu in het systeem.
 
 ---
 
@@ -124,7 +124,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager maakt een nieuw template aan op basis van het type inspectie in het systeem
 
@@ -132,7 +132,7 @@
 
 * Manager slaat het nieuwe template op in het systeem
 
-**Resultaat**:Er is een nieuw template gemaakt op het systeem door Manager.
+**Resultaat**: Er is een nieuw template gemaakt op het systeem door Manager.
 
 ---
 
@@ -150,13 +150,13 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager zoekt het betreffende template op in het systeem
 
 * Manager haalt de template op
 
-**Resultaat**:De gezochte template is opgehaald.
+**Resultaat**: De gezochte template is opgehaald.
 
 ---
 
@@ -174,7 +174,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt de template op (zie Puc 5) van het systeem
 
@@ -182,7 +182,7 @@
 
 * Manager slaat het gewijzigde template op
 
-**Resultaat**:Het template is aangepast door Manager.
+**Resultaat**: Het template is aangepast door Manager.
 
 
 ---
@@ -201,7 +201,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt een template op naar keus (zie puc 6)
 
@@ -209,7 +209,7 @@
 
 * Manager slaat de vragenlijst definitief op in het systeem
 
-**Resultaat**:Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
+**Resultaat**: Er is een nieuwe vragenlijst aanwezig die de inspecteurs kunnen gebruiken.
 
 ---
 
@@ -227,7 +227,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager belt met de klant over het aanmaken van een nieuwe opdracht
 
@@ -254,7 +254,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Het systeem opent na het sluiten van de opdracht de kostenberekening
 
@@ -284,7 +284,7 @@
 
 **Actor**: Manager, klant
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt gegevens op van de klant
 
@@ -298,7 +298,7 @@
 
 **Resultaat**: De klant heeft een inspectie in het systeem laten zetten door Manager en heeft hiervan een bevestigingsmail van ontvangen
 
-**Alternatief scenario stapsgewijze beschrijving (De klant bestaat nog niet in het systeem):**
+**Alternatief scenario stapsgewijze beschrijving (De klant bestaat nog niet in het systeem): **
 
 * Manager verwerkt de gegevens van de nieuwe klant in het systeem
 
@@ -328,7 +328,7 @@
 
 **Actor**: Manager, klant
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Het systeem haalt de gegevens van de klant op
 
@@ -356,7 +356,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt de opdracht op van de klant
 
@@ -386,7 +386,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager haalt het verslag op van het systeem
 
@@ -416,7 +416,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager navigeert naar het rapportage gedeelte
 
@@ -444,7 +444,7 @@
 
 **Actor**: Manager, inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager selecteert de opdracht
 
@@ -476,7 +476,7 @@
 
 **Actor**: Inspecteur, Management
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * De Inspecteur neemt contact op met het management
 
@@ -500,7 +500,7 @@
 
 **Actor**: Manager, Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager neemt contact op met inspecteur
 
@@ -514,7 +514,7 @@
 
 ### Wijziging inspecteurgegevens doorvoeren
 
-**BUC nr.**:
+**BUC nr.**: 
 
 **PUC nr.**: 19
 
@@ -526,7 +526,7 @@
 
 **Actor**: Manager
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Het systeem haalt alle ingediende verzoeken op
 
@@ -540,9 +540,9 @@
 
 ### Inspecteurgegevens wijzigen
 
-**BUC nr.**:
+**BUC nr.**: 
 
-**PUC nr.**:20
+**PUC nr.**: 20
 
 **PUC naam**: Inspecteurgegevens wijzigen
 
@@ -552,7 +552,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * De inspecteur gaat naar zijn gegevens
 
@@ -582,7 +582,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Het systeem toont de inspecteur de agenda
 
@@ -590,13 +590,13 @@
 
 * Het systeem slaat deze data op in de database van FestiSpec
 
-**Resultaat**:** **de beschikbaarheid van de inspecteur is opgeslagen.
+**Resultaat**: ** **de beschikbaarheid van de inspecteur is opgeslagen.
 
 ---
 
 ### Inspectie uitvoeren
 
-**BUC nr.**:7
+**BUC nr.**: 7
 
 **PUC nr.**: 22
 
@@ -608,7 +608,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * De inspecteur haalt de vragenlijst op
 
@@ -616,13 +616,13 @@
 
 * De inspecteur verzend de ingevulde vragenlijst
 
-**Resultaat**:** **de inspectie is uitgevoerd.
+**Resultaat**: ** **de inspectie is uitgevoerd.
 
 ---
 
 ### Vraag beantwoorden
 
-**BUC nr.**:7
+**BUC nr.**: 7
 
 **PUC nr.**: 23
 
@@ -634,7 +634,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * De Inspecteur haalt de lege vragenlijst op 
 
@@ -648,9 +648,9 @@
 
 ### Ingevulde vragenlijst verzenden 
 
-**BUC nr.**:7
+**BUC nr.**: 7
 
-**PUC nr.**:24
+**PUC nr.**: 24
 
 **PUC naam**: Ingevulde vragenlijst verzenden 
 
@@ -660,7 +660,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Het systeem vraagt de inspecteur of deze klaar is met het invullen van de vragenlijst
 
@@ -674,7 +674,7 @@
 
 ### Antwoord wijzigen
 
-**BUC nr.**:7
+**BUC nr.**: 7
 
 **PUC nr.**: 25
 
@@ -686,7 +686,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * De inspecteur pakt de, te wijzigen vraag, erbij
 
@@ -704,7 +704,7 @@
 
 ### Betermelden
 
-**BUC nr.**:3
+**BUC nr.**: 3
 
 **PUC nr.**: 26
 
@@ -716,7 +716,7 @@
 
 **Actor**: Inspecteur
 
-**Stapsgewijze beschrijving (scenario)**:
+**Stapsgewijze beschrijving (scenario)**: 
 
 * Een inspecteur gaat naar zijn gebruikerspagina
 
@@ -744,7 +744,7 @@
 
 **Actor**: Manager, Klant
 
-**Stapsgewijze beschrijving (scenario):**
+**Stapsgewijze beschrijving (scenario): **
 
 * Manager voer NAW gegevens in van de klant
 
