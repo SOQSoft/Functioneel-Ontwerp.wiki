@@ -6,7 +6,7 @@
 |   | Het systeem kan een bevestigingsmail versturen naar de solliciant |  | Essentieel | Functie | 3 |
 |   | Een sollicitant kan zijn CV uploaden  |  | Essentieel | Functie | 4 |
 |   | Het systeem kan de gegevens die ingevoerd zijn <valideren> |  | Belangrijk | Kwaliteit | 5 |
-|   |  | <valideren> = Het controleren van gegevens op correctheid | Essentieel | Kwaliteit | 6 |
+|   |  | <valideren > = Het controleren van gegevens op correctheid | Essentieel | Kwaliteit | 6 |
 |   |  | <validieren> = Het controleren van het <filetype> die word geupload | Essentieel | Kwaliteit | 7 |
 |   |  | <filetype> = PDF, DOCX | Essentieel | Kwaliteit | 8 |
 |  PUC 2: Sollicant uitnodigen |  |  |  |  |  |
