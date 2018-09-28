@@ -25,7 +25,7 @@ https://imgur.com/XtcJ8cj
 9. Uitchecken
 https://imgur.com/mptRoUb
 
-10.
+10. Inloggen
 https://imgur.com/DvwXMLK
 
 11. Huisstijl met mobile design
