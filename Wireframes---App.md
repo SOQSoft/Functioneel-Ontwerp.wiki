@@ -43,7 +43,8 @@ https://imgur.com/GXyoq6R
 13. Template overzicht\
 https://imgur.com/1PFPc8R
 
-14. Rapportage maken
+14. Rapportage maken\
+https://imgur.com/F3DulRO
 
 15. Offerte aanmaken\
 https://imgur.com/iHL5QDu
