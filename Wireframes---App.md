@@ -44,3 +44,6 @@ https://imgur.com/GXyoq6R
 https://imgur.com/1PFPc8R
 
 14. Rapportage maken
+
+15. Offerte aanmaken\
+https://imgur.com/iHL5QDu
