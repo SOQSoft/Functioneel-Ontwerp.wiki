@@ -1,38 +1,49 @@
 1. Offerte overzicht\
-https://imgur.com/On8uBUX
+https://imgur.com/PAyDRIk
 
-2. Factuur aanmaken\
-https://imgur.com/MVmWQdm
+2. Offerte aanmaken\
+https://imgur.com/HikR4nM
 
 3. Inspecteur overzicht\
-https://imgur.com/k0PGrGN
+https://imgur.com/FFHIF3i
 
-4. Inspecteur gegevens aanpassen\
-https://imgur.com/oqbdQ6V
+4. Inspecteur gegevens aanpassen \
+https://imgur.com/doinFvZ
 
-5. Geplande opdrachten\
-https://imgur.com/tUjCm5f
+5. Inspecteur aanmaken\
+https://imgur.com/doinFvZ
 
-6. Klant aanpassen\
+6. Geplande opdrachten\
+https://imgur.com/eyc4AL9
+
+7. klanten overzicht
+https://imgur.com/vaiUW9k
+
+8. Klant aanmaken\
 https://imgur.com/FNIzKfW
 
-7. Overzicht klant gegevens\
-https://imgur.com/1kAgdHL
+9. Klant Aanpassen\
+https://imgur.com/FNIzKfW
 
-8. Solicitanten uitnodigen\
- a. https://imgur.com/7ZDzuVk \
- b. https://imgur.com/NYFlUyV
+10. Overzicht klant gegevens\
+https://imgur.com/oZzUwWW
 
-9. Vragenlijst opstellen\
+11. Solicitanten overzicht\
+https://imgur.com/2UR4TIy
+
+12. Solicitant uitnodigen\
+ https://imgur.com/ivW8sVN
+
+13. Vragenlijst opstellen\
 https://imgur.com/2aOHDIh
 
-10. Inspecteur aannemen\
-https://imgur.com/1giOqj7
+14. Inspecteur aannemen\
+https://imgur.com/vnABm3v
 
-11. Nieuwe klant aanmaken\
+15. Nieuwe klant aanmaken\
  https://imgur.com/xkFcabH
 
-12. Vraag toevoegen\
+16. Vraag toevoegen\
 https://imgur.com/MB2VmiQ \
 https://imgur.com/SWAjL0L \
 https://imgur.com/eX6X2xV \
@@ -40,11 +51,11 @@ https://imgur.com/w351DTb \
 https://imgur.com/3bUHEY7 \
 https://imgur.com/GXyoq6R
 
-13. Template overzicht\
+17. Template overzicht\
 https://imgur.com/1PFPc8R
 
-14. Rapportage maken\
+18. Rapportage maken\
 https://imgur.com/F3DulRO
 
-15. Offerte aanmaken\
+19. Offerte aanmaken\
 https://imgur.com/iHL5QDu
