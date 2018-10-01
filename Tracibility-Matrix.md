@@ -25,7 +25,7 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  [19](https://github.com/SOQSoft/wiki/wiki/PUC's#wijziging-inspecteurgegevens-doorvoeren)| / | / | / | / | / | / | / | / | / | https://imgur.com/iHL5QDu |
 |  [20](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurgegevens-wijzigen) | / | / | / | / | / | / | / | / | / | https://imgur.com/doinFvZ
 |  [21](https://github.com/SOQSoft/wiki/wiki/PUC's#beschikbaarheid-opgeven) |  | x |  | / |  |  |  |  |  | https://imgur.com/a/9ScLJdW
-|  [22](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-uitvoeren)|  |  |  | / |  |  | x |  |  |
+|  [22](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-uitvoeren)|  |  |  | / |  |  | x |  |  | https://imgur.com/rUCASyD
 |  [23](https://github.com/SOQSoft/wiki/wiki/PUC's#vraag-beantwoorden)|  |  |  | / |  |  | x |  |  | https://imgur.com/yRE0BVO
 |  [24](https://github.com/SOQSoft/wiki/wiki/PUC's#ingevulde-vragenlijst-verzenden)|  |  |  | / |  |  | x |  |  | https://imgur.com/rUCASyD
 |  [25](https://github.com/SOQSoft/wiki/wiki/PUC's#antwoord-wijzigen)|  |  |  | / |  |  | x |  |  | https://imgur.com/yRE0BVO
