@@ -31,3 +31,4 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  [25](https://github.com/SOQSoft/wiki/wiki/PUC's#antwoord-wijzigen)|  |  |  | / |  |  | x |  |  | https://imgur.com/yRE0BVO
 |  [26](https://github.com/SOQSoft/wiki/wiki/PUC's#betermelden)|  |  | x | / |  |  |  |  |  |
 |  [27](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuwe-klant-aanmelden)|  |  |  | / | x |  |  |  |  |
+https://imgur.com/FNIzKfW
