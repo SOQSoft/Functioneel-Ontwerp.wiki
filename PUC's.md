@@ -460,30 +460,6 @@
 
 ---
 
-### Ziekmelden
-
-**BUC nr.**: 3
-
-**PUC nr.**: 17
-
-**PUC naam**: Ziekmelden
-
-**Trigger**: Ziek zijn
-
-**Pre-Conditie**: De inspecteur staat als actief in het systeem
-
-**Actor**: Inspecteur, Management
-
-**Stapsgewijze beschrijving (scenario)**:
-
-* De Inspecteur neemt contact op met het management
-
-* Management veranderd de status van de Inspecteur naar ziek
-
-**Resultaat**: De Inspecteur staat ziekgemeld in het systeem.
-
----
-
 ### Vervanging regelen voor zieken
 
 **BUC nr.**: 3
