@@ -58,6 +58,5 @@ https://imgur.com/1PFPc8R
 https://imgur.com/F3DulRO
 
 19. Inspecteur inplannen\
-https://imgur.com/a/S6hc9pP\
-https://imgur.com/a/2aIrdpP\
+https://imgur.com/a/S6hc9pP || https://imgur.com/a/2aIrdpP\
 
