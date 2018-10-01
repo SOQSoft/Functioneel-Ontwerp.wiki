@@ -18,17 +18,20 @@ https://imgur.com/0QYoI8e
 6. Inspecteur gegevens wijzigen\
 https://imgur.com/0w4JKW7
 
-7. Inchecken bevestigen\
+7. Beschikbaarheid aangeven\
+https://imgur.com/a/9ScLJdW
+
+8. Inchecken bevestigen\
 https://imgur.com/XtcJ8cj
 
-8. Uitchecken\
+9. Uitchecken\
 https://imgur.com/mptRoUb
 
-9. Vragenlijst\
+10. Vragenlijst\
 https://imgur.com/yRE0BVO
 
-10. Ingevulde vragen verzenden\
+11. Ingevulde vragen verzenden\
 https://imgur.com/rUCASyD
 
-11. Huisstijl met mobile design\
+12. Huisstijl met mobile design\
 https://imgur.com/vHLpnkt
