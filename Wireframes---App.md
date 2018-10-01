@@ -2,7 +2,7 @@
 https://imgur.com/PAyDRIk
 
 2. Offerte aanmaken\
-https://imgur.com/HikR4nM
+https://imgur.com/iHL5QDu
 
 3. Inspecteur overzicht\
 https://imgur.com/FFHIF3i
@@ -57,5 +57,3 @@ https://imgur.com/1PFPc8R
 18. Rapportage maken\
 https://imgur.com/F3DulRO
 
-19. Offerte aanmaken\
-https://imgur.com/iHL5QDu
