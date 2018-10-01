@@ -5,13 +5,13 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  BUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | wireframe |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
 |  PUC |  |  |  |  |  |  |  |  |  |
-|  [1](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-meldt-zich-aan) | x |  |  | / |  |  |  |  |  | https://imgur.com/PAyDRIk |
-|  [2](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-uitnodigen-voor-gesprek) | x |  |  | / |  |  |  |  |  | https://imgur.com/HikR4nM |
-|  [3](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-aannemen) | x |  |  | / |  |  |  |  |  | https://imgur.com/FFHIF3i |
-|  [4](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuw-template-maken) |  |  |  | / |  |  | x |  |  | https://imgur.com/doinFvZ |
-|  [5](https://github.com/SOQSoft/wiki/wiki/PUC's#template-ophalen) |  |  |  | / |  |  | x |  |  | https://imgur.com/doinFvZ |
-|  [6](https://github.com/SOQSoft/wiki/wiki/PUC's#template-wijzigen) |  |  |  | / |  |  | x |  |  | https://imgur.com/eyc4AL9 |
-|  [7](https://github.com/SOQSoft/wiki/wiki/PUC's#vragenlijst-maken) |  |  |  | / |  | x |  |  |  | https://imgur.com/vaiUW9k |
+|  [1](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-meldt-zich-aan) | x |  |  | / |  |  |  |  |  | https://imgur.com/iQMVXBm |
+|  [2](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-uitnodigen-voor-gesprek) | x |  |  | / |  |  |  |  |  | https://imgur.com/ivW8sVN https://imgur.com/ivW8sVN |
+|  [3](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-aannemen) | x |  |  | / |  |  |  |  |  | https://imgur.com/1giOqj7 |
+|  [4](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuw-template-maken) |  |  |  | / |  |  | x |  |  | https://imgur.com/MB2VmiQ |
+|  [5](https://github.com/SOQSoft/wiki/wiki/PUC's#template-ophalen) |  |  |  | / |  |  | x |  |  | https://imgur.com/1PFPc8R |
+|  [6](https://github.com/SOQSoft/wiki/wiki/PUC's#template-wijzigen) |  |  |  | / |  |  | x |  |  | https://imgur.com/MB2VmiQ |
+|  [7](https://github.com/SOQSoft/wiki/wiki/PUC's#vragenlijst-maken) |  |  |  | / |  | x |  |  |  | https://imgur.com/2aOHDIh |
 |  [8](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuwe-opdracht-aanmaken) |  |  |  | / | x |  |  |  |  | https://imgur.com/FNIzKfW |
 |  [9](https://github.com/SOQSoft/wiki/wiki/PUC's#offerte-opstellen) |  |  |  | / |  |  |  |  | x | https://imgur.com/FNIzKfW |
 |  [10](https://github.com/SOQSoft/wiki/wiki/PUC's#opdracht-verwerken-tot-een-inspectie) |  |  |  | / | x |  |  |  |  | https://imgur.com/oZzUwWW |
