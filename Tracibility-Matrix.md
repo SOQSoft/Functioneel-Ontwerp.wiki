@@ -19,7 +19,7 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  [12](https://github.com/SOQSoft/wiki/wiki/PUC's#factuur-opstellen) |  |  |  | / |  |  |  |  | x |  https://imgur.com/ivW8sVN |
 |  [14](https://github.com/SOQSoft/wiki/wiki/PUC's#festival-rapport-maken) |  |  |  | / |  |  |  | x |  | https://imgur.com/F3DulRO |
 |  [15](https://github.com/SOQSoft/wiki/wiki/PUC's#managementrapportage-opvragen) |  |  |  | / |  |  |  |  |  | https://imgur.com/F3DulRO |
-|  [16](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurs-inplannen) |  |  |  | / | x |  |  |  |  | https://imgur.com/a/S6hc9pP |
+|  [16](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurs-inplannen) |  |  |  | / | x |  |  |  |  | https://imgur.com/a/S6hc9pP / https://imgur.com/a/2aIrdpP |
 |  [17](https://github.com/SOQSoft/wiki/wiki/PUC's#ziekmelden)|  |  | x | / |  |  |  |  |  | Niet meer nodig |
 |  [18](https://github.com/SOQSoft/wiki/wiki/PUC's#vervanging-regelen-voor-zieken)|  |  | x | / |  |  |  |  |  | Niet meer nodig |
 |  [19](https://github.com/SOQSoft/wiki/wiki/PUC's#wijziging-inspecteurgegevens-doorvoeren)| / | / | / | / | / | / | / | / | / | https://imgur.com/oqbdQ6V |
