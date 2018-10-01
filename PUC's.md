@@ -15,7 +15,6 @@
 - [Festival rapport maken](#festival-rapport-maken)
 - [Managementrapportage opvragen](#managementrapportage-opvragen)
 - [Inspecteurs inplannen](#inspecteurs-inplannen)
-- [Ziekmelden](#ziekmelden)
 - [Vervanging regelen voor zieken](#vervanging-regelen-voor-zieken)
 - [Wijziging inspecteurgegevens doorvoeren](#wijziging-inspecteurgegevens-doorvoeren)
 - [Inspecteurgegevens wijzigen](#inspecteurgegevens-wijzigen)
@@ -24,7 +23,6 @@
 - [Vraag beantwoorden](#vraag-beantwoorden)
 - [Ingevulde vragenlijst verzenden](#ingevulde-vragenlijst-verzenden)
 - [Antwoord wijzigen](#antwoord-wijzigen)
-- [Betermelden](#betermelden)
 - [Nieuwe klant aanmelden](#nieuwe-klant-aanmelden)
 
 # Product use cases
@@ -699,34 +697,6 @@
 * Het systeem slaat het nieuwe antwoord op
 
 **Resultaat**: Een vraag is gewijzigd.
-
----
-
-### Betermelden
-
-**BUC nr.**: 3
-
-**PUC nr.**: 26
-
-**PUC naam**: Betermelden
-
-**Trigger**: Een inspecteur is hersteld
-
-**Pre-Conditie**: Inspecteur staat nog ziekgemeld in het systeem
-
-**Actor**: Inspecteur
-
-**Stapsgewijze beschrijving (scenario)**: 
-
-* Een inspecteur gaat naar zijn gebruikerspagina
-
-* Een inspecteur meld zich als beter
-
-* Het systeem verstuurd een mail naar de manager met de boodschap dat de inspecteur beter is
-
-* Het systeem wijzigt de status van een inspecteur naar actief
-
-**Resultaat**: Inspecteur staat betergemeld in het systeem.
 
 ---
 
