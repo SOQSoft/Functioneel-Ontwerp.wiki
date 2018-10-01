@@ -11,7 +11,7 @@ https://imgur.com/FFHIF3i
 https://imgur.com/doinFvZ
 
 5. Inspecteur aanmaken\
-https://imgur.com/doinFvZ
+https://imgur.com/1giOqj7
 
 6. Geplande opdrachten\
 https://imgur.com/eyc4AL9
