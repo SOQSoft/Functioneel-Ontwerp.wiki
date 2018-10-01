@@ -2,27 +2,27 @@ Van BUC naar PUC. Hier staan de BUCs en PUCs genummerd weer gegeven, vervolgens 
 
 Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 
-|  BUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  BUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | wireframe |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
 |  PUC |  |  |  |  |  |  |  |  |  |
-|  [1](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-meldt-zich-aan) | x |  |  | / |  |  |  |  |  |
-|  [2](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-uitnodigen-voor-gesprek) | x |  |  | / |  |  |  |  |  |
-|  [3](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-aannemen) | x |  |  | / |  |  |  |  |  |
-|  [4](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuw-template-maken) |  |  |  | / |  |  | x |  |  |
-|  [5](https://github.com/SOQSoft/wiki/wiki/PUC's#template-ophalen) |  |  |  | / |  |  | x |  |  |
-|  [6](https://github.com/SOQSoft/wiki/wiki/PUC's#template-wijzigen) |  |  |  | / |  |  | x |  |  |
-|  [7](https://github.com/SOQSoft/wiki/wiki/PUC's#vragenlijst-maken) |  |  |  | / |  | x |  |  |  |
-|  [8](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuwe-opdracht-aanmaken) |  |  |  | / | x |  |  |  |  |
-|  [9](https://github.com/SOQSoft/wiki/wiki/PUC's#offerte-opstellen) |  |  |  | / |  |  |  |  | x |
-|  [10](https://github.com/SOQSoft/wiki/wiki/PUC's#opdracht-verwerken-tot-een-inspectie) |  |  |  | / | x |  |  |  |  |
-|  [11](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-annuleren) |  |  |  | / | x |  |  |  |  |
-|  [12](https://github.com/SOQSoft/wiki/wiki/PUC's#factuur-opstellen) |  |  |  | / |  |  |  |  | x |
-|  [14](https://github.com/SOQSoft/wiki/wiki/PUC's#festival-rapport-maken) |  |  |  | / |  |  |  | x |  |
-|  [15](https://github.com/SOQSoft/wiki/wiki/PUC's#managementrapportage-opvragen) |  |  |  | / |  |  |  |  |  |
-|  [16](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurs-inplannen) |  |  |  | / | x |  |  |  |  |
-|  [17](https://github.com/SOQSoft/wiki/wiki/PUC's#ziekmelden)|  |  | x | / |  |  |  |  |  |
-|  [18](https://github.com/SOQSoft/wiki/wiki/PUC's#vervanging-regelen-voor-zieken)|  |  | x | / |  |  |  |  |  |
-|  [19](https://github.com/SOQSoft/wiki/wiki/PUC's#wijziging-inspecteurgegevens-doorvoeren)| / | / | / | / | / | / | / | / | / |
+|  [1](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-meldt-zich-aan) | x |  |  | / |  |  |  |  |  | https://imgur.com/PAyDRIk |
+|  [2](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-uitnodigen-voor-gesprek) | x |  |  | / |  |  |  |  |  | https://imgur.com/HikR4nM |
+|  [3](https://github.com/SOQSoft/wiki/wiki/PUC's#sollicitant-aannemen) | x |  |  | / |  |  |  |  |  | https://imgur.com/FFHIF3i |
+|  [4](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuw-template-maken) |  |  |  | / |  |  | x |  |  | https://imgur.com/doinFvZ |
+|  [5](https://github.com/SOQSoft/wiki/wiki/PUC's#template-ophalen) |  |  |  | / |  |  | x |  |  | https://imgur.com/doinFvZ |
+|  [6](https://github.com/SOQSoft/wiki/wiki/PUC's#template-wijzigen) |  |  |  | / |  |  | x |  |  | https://imgur.com/eyc4AL9 |
+|  [7](https://github.com/SOQSoft/wiki/wiki/PUC's#vragenlijst-maken) |  |  |  | / |  | x |  |  |  | https://imgur.com/vaiUW9k |
+|  [8](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuwe-opdracht-aanmaken) |  |  |  | / | x |  |  |  |  | https://imgur.com/FNIzKfW |
+|  [9](https://github.com/SOQSoft/wiki/wiki/PUC's#offerte-opstellen) |  |  |  | / |  |  |  |  | x | https://imgur.com/FNIzKfW |
+|  [10](https://github.com/SOQSoft/wiki/wiki/PUC's#opdracht-verwerken-tot-een-inspectie) |  |  |  | / | x |  |  |  |  | https://imgur.com/oZzUwWW |
+|  [11](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-annuleren) |  |  |  | / | x |  |  |  |  | https://imgur.com/2UR4TIy |
+|  [12](https://github.com/SOQSoft/wiki/wiki/PUC's#factuur-opstellen) |  |  |  | / |  |  |  |  | x |  https://imgur.com/ivW8sVN |
+|  [14](https://github.com/SOQSoft/wiki/wiki/PUC's#festival-rapport-maken) |  |  |  | / |  |  |  | x |  | https://imgur.com/vnABm3v |
+|  [15](https://github.com/SOQSoft/wiki/wiki/PUC's#managementrapportage-opvragen) |  |  |  | / |  |  |  |  |  | https://imgur.com/xkFcabH |
+|  [16](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurs-inplannen) |  |  |  | / | x |  |  |  |  | https://imgur.com/MB2VmiQ https://imgur.com/SWAjL0L https://imgur.com/eX6X2xV https://imgur.com/w351DTb https://imgur.com/3bUHEY7 https://imgur.com/GXyoq6R |
+|  [17](https://github.com/SOQSoft/wiki/wiki/PUC's#ziekmelden)|  |  | x | / |  |  |  |  |  | https://imgur.com/1PFPc8R |
+|  [18](https://github.com/SOQSoft/wiki/wiki/PUC's#vervanging-regelen-voor-zieken)|  |  | x | / |  |  |  |  |  | https://imgur.com/F3DulRO |
+|  [19](https://github.com/SOQSoft/wiki/wiki/PUC's#wijziging-inspecteurgegevens-doorvoeren)| / | / | / | / | / | / | / | / | / | https://imgur.com/iHL5QDu |
 |  [20](https://github.com/SOQSoft/wiki/wiki/PUC's#inspecteurgegevens-wijzigen) | / | / | / | / | / | / | / | / | / |
 |  [21](https://github.com/SOQSoft/wiki/wiki/PUC's#beschikbaarheid-opgeven) |  | x |  | / |  |  |  |  |  |
 |  [22](https://github.com/SOQSoft/wiki/wiki/PUC's#inspectie-uitvoeren)|  |  |  | / |  |  | x |  |  |
@@ -31,9 +31,3 @@ Alle PUC nummer zijn verwijzingen naar de PUCs, ze zijn ook clickable.
 |  [25](https://github.com/SOQSoft/wiki/wiki/PUC's#antwoord-wijzigen)|  |  |  | / |  |  | x |  |  |
 |  [26](https://github.com/SOQSoft/wiki/wiki/PUC's#betermelden)|  |  | x | / |  |  |  |  |  |
 |  [27](https://github.com/SOQSoft/wiki/wiki/PUC's#nieuwe-klant-aanmelden)|  |  |  | / | x |  |  |  |  |
-
-Van PUC naar wireframes
-
-|  PUC | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  Wireframe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
