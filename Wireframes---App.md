@@ -1,5 +1,7 @@
+
+
 1. Offerte overzicht\
-https://imgur.com/PAyDRIk
+![](https://imgur.com/PAyDRIk)
 
 2. Offerte aanmaken\
 https://imgur.com/iHL5QDu
