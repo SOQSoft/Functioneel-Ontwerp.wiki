@@ -1,5 +1,6 @@
 
-![test](https://imgur.com/PAyDRIk)
+
+![test](https://imgur.com/PAyDRIk.png)
 
 1. Offerte overzicht\
 ![](https://imgur.com/PAyDRIk)
