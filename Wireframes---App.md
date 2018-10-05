@@ -61,5 +61,5 @@
 ![](https://imgur.com/F3DulRO.png)
 
 19. Inspecteur inplannen\
-![](https://imgur.com/a/S6hc9pP.png) || ![](https://imgur.com/a/2aIrdpP.png)
+![](https://imgur.com/S6hc9pP.png) || ![](https://imgur.com/2aIrdpP.png)
 
