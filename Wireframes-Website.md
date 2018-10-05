@@ -11,7 +11,7 @@
 6. Inspecteur gegevens wijzigen\
 ![](https://i.imgur.com/0w4JKW7.png)
 7. Beschikbaarheid aangeven\
-![](https://i.imgur.com/a/9ScLJdW.png)
+![](https://i.imgur.com/KO9JqTT.png)
 8. Inchecken bevestigen\
 ![](https://i.imgur.com/XtcJ8cj.png)
 9. Uitchecken\
