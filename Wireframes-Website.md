@@ -1,5 +1,3 @@
-# Wireframes - Website
-
 1. Sollicitant meldt zich aan\
 ![](https://i.imgur.com/iQMVXBm.png)
 2. Home\
